@@ -31,8 +31,8 @@ import { SiteDataProvider, useSiteData } from "./context/SiteDataContext";
 import Admin from "./pages/Admin";
 import "./styles.css";
 
-const townImage = "/images/town-aerial.jpg";
-const landmarkImage = "/images/hilltop-landmark.jpg";
+const townImage = `${import.meta.env.BASE_URL}images/town-aerial.jpg`;
+const landmarkImage = `${import.meta.env.BASE_URL}images/hilltop-landmark.jpg`;
 
 function openWhatsApp(message) {
   const url = `https://wa.me/963951520789?text=${encodeURIComponent(message)}`;

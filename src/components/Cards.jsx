@@ -12,10 +12,10 @@ export function BusinessCard({item}) {
 }
 export function PlaceCard({item,featured=false}) {
   return <Reveal className={featured?"place-reveal featured":"place-reveal"}><Link to="/discover" className="place-card">
-    <img src={item.image || "/images/town-aerial.jpg"} alt={item.title} loading="lazy"/><div className="place-shade"/>
+    <img src={item.image || `${import.meta.env.BASE_URL}images/town-aerial.jpg`} alt={item.title} loading="lazy"/><div className="place-shade"/>
     <div className="place-content"><span className="place-kicker">{item.category}</span><h3>{item.title}</h3><p>{item.description}</p><span className="place-action">اكتشف <ArrowLeft size={16}/></span></div>
   </Link></Reveal>
 }
 export function NewsCard({item}) {
-  return <Reveal><article className="news-card"><Link to={`/news/${item.id}`} className="news-image"><img src={item.image || "/images/town-aerial.jpg"} alt="" loading="lazy"/>{item.sample && <span className="sample-tag">نموذج</span>}</Link><div className="news-copy"><span className="eyebrow">من مجتمع البلدة</span><h3><Link to={`/news/${item.id}`}>{item.title}</Link></h3><p>{item.excerpt}</p><Link className="card-link" to={`/news/${item.id}`}>اقرأ التفاصيل <ArrowLeft size={16}/></Link></div></article></Reveal>
+  return <Reveal><article className="news-card"><Link to={`/news/${item.id}`} className="news-image"><img src={item.image || `${import.meta.env.BASE_URL}images/town-aerial.jpg`} alt="" loading="lazy"/>{item.sample && <span className="sample-tag">نموذج</span>}</Link><div className="news-copy"><span className="eyebrow">من مجتمع البلدة</span><h3><Link to={`/news/${item.id}`}>{item.title}</Link></h3><p>{item.excerpt}</p><Link className="card-link" to={`/news/${item.id}`}>اقرأ التفاصيل <ArrowLeft size={16}/></Link></div></article></Reveal>
 }
