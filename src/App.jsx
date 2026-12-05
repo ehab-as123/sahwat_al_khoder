@@ -1104,7 +1104,7 @@ export default function App() {
         <Route path="add-business" element={<AddBusiness />} />
         <Route path="contact" element={<Contact />} />
         <Route path="gallery" element={<Gallery />} />
-        <Route path="admin" element={<Admin />} />
+        <Route path="ehab" element={<Admin />} />
         <Route path="*" element={<NotFound />} />
       </Route>
       </Routes>
